@@ -46,7 +46,7 @@ Restart each session you want reachable (extensions load at session start).
 This repo also ships `.omp-plugin/marketplace.json`, so it works as an omp marketplace source:
 
 ```sh
-omp plugin marketplace add andreiverdes/agent-collective
+omp plugin marketplace add horizon-loop/agent-collective
 omp plugin install agent-collective@agent-collective
 ```
 
@@ -122,7 +122,7 @@ offline callsign, 1 any other failure.
 
 [`tern/`](tern/README.md) is a Tern plugin: a **Collective** pane beside your agent panes, with the
 same list, a thread view, a composer that sends through the CLI, and **Go to pane**. Install it with
-`tern plugin install github.com/andreiverdes/agent-collective/tern`.
+`tern plugin install github.com/horizon-loop/agent-collective/tern`.
 
 ### Callsigns
 

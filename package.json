@@ -55,12 +55,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/andreiverdes/agent-collective.git"
+    "url": "git+https://github.com/horizon-loop/agent-collective.git"
   },
   "bugs": {
-    "url": "https://github.com/andreiverdes/agent-collective/issues"
+    "url": "https://github.com/horizon-loop/agent-collective/issues"
   },
-  "homepage": "https://github.com/andreiverdes/agent-collective#readme",
+  "homepage": "https://github.com/horizon-loop/agent-collective#readme",
   "author": "andreiverdes (https://github.com/andreiverdes)",
   "pi": {
     "extensions": [

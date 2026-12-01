@@ -7,7 +7,7 @@ Tern pane. Pick a session to read its thread, jump to its pane or message it fro
 ## Install
 
 ```sh
-tern plugin install github.com/andreiverdes/agent-collective/tern
+tern plugin install github.com/horizon-loop/agent-collective/tern
 ```
 
 For development, use the checkout in place:
