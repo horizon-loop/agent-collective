@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.5
+
+- The npm package is now `@horizonloop/agent-collective`; `agent-collective` is deprecated and points here. Install with
+  `omp plugin install @horizonloop/agent-collective` or `pi install npm:@horizonloop/agent-collective`, after removing
+  the old one. The Tern block finds the CLI under either name.
+
 ## 0.5.4
 
 - `/resume` inside a running omp now brings back the resumed session's callsign (its `/callsign`

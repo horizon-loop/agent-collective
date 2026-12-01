@@ -18,8 +18,9 @@ tern plugin reload               # after editing host.luau, window.luau or style
 ```
 
 The block runs the agent-collective CLI, so agent-collective itself must be installed
-(`omp plugin install agent-collective`). It looks for the CLI in
-`~/.omp/plugins/node_modules/agent-collective/dist/agent-collective.js`, then beside a linked
+(`omp plugin install @horizonloop/agent-collective`). It looks for the CLI in
+`~/.omp/plugins/node_modules/@horizonloop/agent-collective/dist/agent-collective.js` (or the unscoped path of
+releases before 0.5.5), then beside a linked
 checkout (`<repo>/bin/agent-collective.ts`), and runs it with bun or Node 22.18+ (the checkout's
 `.ts` needs 22.18), found by absolute path (`~/.bun/bin`,
 `/opt/homebrew/bin`, `/usr/local/bin`, `~/.volta/bin`, `~/.nvm`, then Tern's `PATH`). To point it

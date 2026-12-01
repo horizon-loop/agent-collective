@@ -29,17 +29,21 @@ Three rules:
 omp:
 
 ```sh
-omp plugin install agent-collective
-omp --profile <name> plugin install agent-collective   # once per extra profile
+omp plugin install @horizonloop/agent-collective
+omp --profile <name> plugin install @horizonloop/agent-collective   # once per extra profile
 ```
 
 pi:
 
 ```sh
-pi install npm:agent-collective
+pi install npm:@horizonloop/agent-collective
 ```
 
 Restart each session you want reachable (extensions load at session start).
+
+The npm package moved to the `@horizonloop` scope in 0.5.5. If you installed `agent-collective`, remove it first
+(`omp plugin uninstall agent-collective`, `pi remove npm:agent-collective`): two copies loaded in one process means two
+nodes per session.
 
 This repo also ships `.omp-plugin/marketplace.json`, so it works as an omp marketplace source:
 
