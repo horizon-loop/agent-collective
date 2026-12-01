@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/brand/agent-collective.svg" alt="Agent Collective" width="320">
-</p>
+<p align="center"><img src="docs/brand/agent-collective-card.png" alt="Agent Collective: your agent sessions, talking to each other. A HorizonLoop project." width="100%"></p>
 
 # agent-collective
 
@@ -201,3 +199,5 @@ npm test   # spawns real processes on real sockets under a temp HOME (~30 s)
 ## License
 
 MIT
+
+Agent Collective is a [HorizonLoop](https://horizonloop.com) project.
